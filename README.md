@@ -1,94 +1,24 @@
-# aws-cloud-admin-lab
+# Cloud and Infrastructure Administration Labs
 
-Hands-on AWS cloud administration lab with networking, security, monitoring, and incident recovery
+This repository is a developing personal learning workspace. Its current tracked material is primarily a Hybrid Cloud Systems Lab (HCSL) home-lab record for OpenWrt, Raspberry Pi, and network operations. The AWS cloud administration sections below describe planned documentation areas; they do not by themselves prove that an AWS environment has been deployed.
 
+## Current repository contents
 
+- Sanitized home-lab network baseline and topology
+- OpenWrt operational reference material
+- Temporary Layer-2 bridge documentation
+- Raspberry Pi host notes and selected screenshots
 
-\# AWS Cloud Admin Lab
+These materials describe a personal lab, not production engineering work. Public examples use documentation-only addresses and generic host labels. Do not add real credentials, account identifiers, public IPs, or unredacted operational configuration.
 
+## AWS lab status
 
+An AWS administration lab is intended to cover networking, security, compute, monitoring, and recovery. Architecture details, deployment evidence, validation results, cleanup steps, and cost controls are not yet documented here. Add them only after implementation and review.
 
-\## Purpose of This Lab
+## Reproducibility and validation
 
-This lab demonstrates foundational cloud administration skills using AWS, including networking design, security controls, compute provisioning, monitoring, and incident-style troubleshooting.
+Each lab document should state its environment, verified commands, observed results, limitations, and rollback or cleanup steps. Validation claims in individual notes are not independently audited by this repository README.
 
+## License
 
-
-The goal is to simulate the responsibilities of a junior cloud administrator or cloud operations role.
-
-
-
----
-
-
-
-\## Architecture Overview
-
-This environment consists of a custom AWS VPC with public and private subnets, controlled routing, security groups enforcing least privilege, and EC2-based compute with monitoring enabled.
-
-
-
-(Architecture diagram will be added.)
-
-
-
----
-
-
-
-\## Networking Design
-
-\_This section documents the network layout, routing decisions, and traffic flow.\_
-
-
-
----
-
-
-
-\## Security Design
-
-\_This section documents IAM usage, security groups, and access controls.\_
-
-
-
----
-
-
-
-\## Compute \& OS Configuration
-
-\_This section documents EC2 configuration and Linux-level setup.\_
-
-
-
----
-
-
-
-\## Monitoring \& Operations
-
-\_This section documents CloudWatch metrics, alarms, and operational visibility.\_
-
-
-
----
-
-
-
-\## Failure Simulation \& Recovery
-
-\_This section documents intentional failures, observed symptoms, root cause analysis, and recovery steps.\_
-
-
-
----
-
-
-
-\## Lessons Learned
-
-\_This section documents design tradeoffs, mistakes made, and operational insights.\_
-
-
-
+No root license is currently provided. Do not assume permission to reuse repository content.
