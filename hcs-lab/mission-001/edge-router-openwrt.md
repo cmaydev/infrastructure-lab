@@ -1,36 +1,19 @@
-\## Hardware
+## Hardware
+OpenWrt-based consumer router (model omitted from this public note).
 
-GL.iNet AC1300
+## Firmware Version
+Not recorded in this sanitized public summary.
 
+## WAN Configuration
+The original note described a DHCP client upstream. Use a documentation-only example range such as 192.0.2.0/24 in any diagram; the actual upstream network is intentionally omitted.
 
+## LAN Configuration
+The original note described a routed lab subnet. Use a documentation-only example range such as 198.51.100.0/24 in any diagram; the actual lab subnet is intentionally omitted.
 
-\## Firmware Version
+## DHCP Strategy
+The original note reported dnsmasq providing dynamic DHCP leases on the LAN.
 
-<from: cat /etc/openwrt\_release>
+## Static Leases
+None documented.
 
-
-
-\## WAN Configuration
-
-eth1 configured as DHCP client; upstream subnet 203.0.113.0/24.
-
-
-
-\## LAN Configuration
-
-br-lan provides routed lab subnet 198.51.100.0/24.
-
-
-
-\## DHCP Strategy
-
-dnsmasq providing DHCP on LAN (dynamic leases only).
-
-
-
-\## Static Leases
-
-None (not configured yet).
-
-
-
+The original operational addressing and exact device details belong in the private engineering record, not this public summary.
