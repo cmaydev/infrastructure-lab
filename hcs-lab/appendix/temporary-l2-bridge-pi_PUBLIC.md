@@ -6,7 +6,7 @@ This document describes a **temporary Layer-2 Ethernet bridge** implemented usin
 The device exists solely to:
 - Extend available Ethernet ports
 - Behave like an **unmanaged switch**
-- Be safely removed later with **no impact** to the lab
+- Be removed later with connectivity revalidated
 
 This is **infrastructure glue**, not a permanent node or service.
 
@@ -52,7 +52,7 @@ All addressing examples are sanitized for public documentation.
 ---
 
 ## Validation
-Bridge functionality is validated indirectly:
+Historical validation criteria (results have not been independently rechecked):
 - Downstream hosts receive DHCP leases
 - Hosts can reach the gateway
 - DNS resolution works

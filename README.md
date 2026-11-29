@@ -1,24 +1,27 @@
-# Cloud and Infrastructure Administration Labs
+# Infrastructure Lab
 
-This repository is a developing personal learning workspace. Its current tracked material is primarily a Hybrid Cloud Systems Lab (HCSL) home-lab record for OpenWrt, Raspberry Pi, and network operations. The AWS cloud administration sections below describe planned documentation areas; they do not by themselves prove that an AWS environment has been deployed.
+Historical documentation and operational reference material from a personal physical infrastructure laboratory. This repository previously used the name aws-cloud-admin-lab; the current material is primarily on-premises networking, not a demonstrated AWS deployment.
 
-## Current repository contents
+## Contents
 
-- Sanitized home-lab network baseline and topology
-- OpenWrt operational reference material
-- Temporary Layer-2 bridge documentation
-- Raspberry Pi host notes and selected screenshots
+- [Historical network baseline](hcs-lab/network/NETWORK_BASELINE_PUBLIC.md)
+- [Sanitized topology source](hcs-lab/network/network-map-public.drawio.xml)
+- [OpenWrt operational reference](hcs-lab/appendix/openwrt-quickstart_PUBLIC.md)
+- [Temporary Layer-2 bridge](hcs-lab/appendix/temporary-l2-bridge-pi_PUBLIC.md)
+- [Windows and Linux connectivity reference](hcs-lab/appendix/windows-linux-recon-cheatsheet_PUBLIC.md)
+- [Historical gateway note](hcs-lab/mission-001/edge-router-openwrt.md)
+- [Historical Raspberry Pi note](hcs-lab/mission-001/raspberry-pi-node.md)
 
-These materials describe a personal lab, not production engineering work. Public examples use documentation-only addresses and generic host labels. Do not add real credentials, account identifiers, public IPs, or unredacted operational configuration.
+## Evidence and limitations
 
-## AWS lab status
+The documents describe an earlier personal lab topology and learning activities. They are not a current network inventory, production engineering experience, or proof of independently validated competency. Historical observations have not been independently repeated as part of this repository cleanup.
 
-An AWS administration lab is intended to cover networking, security, compute, monitoring, and recovery. Architecture details, deployment evidence, validation results, cleanup steps, and cost controls are not yet documented here. Add them only after implementation and review.
+Future case studies will include objectives, sanitized configurations, observed results, reproducible validation and limitations, where evidence supports them. AWS-specific labs belong in a separate repository once substantive work exists.
 
-## Reproducibility and validation
+## Security and privacy
 
-Each lab document should state its environment, verified commands, observed results, limitations, and rollback or cleanup steps. Validation claims in individual notes are not independently audited by this repository README.
+Use synthetic addresses and generic host labels. Never commit secrets, real operational configurations, private assessments, or unreviewed screenshots. Legacy material in Git history requires a separate security review.
 
-## License
+## Licensing
 
 No root license is currently provided. Do not assume permission to reuse repository content.
